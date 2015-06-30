@@ -1,2 +1,2 @@
 # Link to the game
-[Game](https://dl.dropboxusercontent.com/u/42285610/Builds/BlockBasher/index.html)
+[client download](https://dl.dropboxusercontent.com/u/42285610/Builds/BlockBasher_Client/BlockBasher_Client.rar)
